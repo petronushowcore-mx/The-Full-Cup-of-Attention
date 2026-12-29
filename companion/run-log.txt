@@ -1,0 +1,18 @@
+input run_all.py sha256 990cb171bed6e62ce9c4897b23b9700f612a1161c4fc76afc78a30a6ed65393f
+input cup_example.py sha256 ff5c225925b766a55b2ce42e1d7df8b6e3242b93b7efb634373c565b435156c6
+input deltae-124d9c1/relational.py sha256 51e5eacfc909dfc65205c4dcf2f1f5303243542a078e9f716e91b545cba417ec
+cup_example: 14/14 checks hold
+break 1: reds=['C2_same_move_two_verdicts', 'C3_full_channel_statuses_and_corridors', 'C4_weak_channel_status_corridor_policy', 'C5_verdict_not_factored_by_weak_channel', 'C6_dropped_viewpoint_false_admission', 'C7_only_minimal_conflict_is_the_triple', 'C10_reversed_rule_one_move_each_none_common', 'C12_dropped_body_offers_what_the_body_blocks', 'C13_reversed_rule_weak_channel'] expected_first=C2_same_move_two_verdicts shadowed=['C6_dropped_viewpoint_false_admission'] -> BITES
+break 2: reds=['C4_weak_channel_status_corridor_policy', 'C5_verdict_not_factored_by_weak_channel', 'C12_dropped_body_offers_what_the_body_blocks', 'C13_reversed_rule_weak_channel'] expected_first=C4_weak_channel_status_corridor_policy shadowed=['C12_dropped_body_offers_what_the_body_blocks', 'C5_verdict_not_factored_by_weak_channel'] -> BITES
+break 3: reds=['C3_full_channel_statuses_and_corridors', 'C4_weak_channel_status_corridor_policy', 'C7_only_minimal_conflict_is_the_triple', 'C10_reversed_rule_one_move_each_none_common'] expected_first=C3_full_channel_statuses_and_corridors shadowed=[] -> BITES
+break 4: reds=['H1_common_first_move_no_common_two_step_trajectory'] expected_first=H1_common_first_move_no_common_two_step_trajectory shadowed=[] -> BITES
+break 5: reds=['C1_joint_set_four_ways_any_order', 'C3_full_channel_statuses_and_corridors', 'C4_weak_channel_status_corridor_policy', 'C6_dropped_viewpoint_false_admission', 'C10_reversed_rule_one_move_each_none_common', 'C13_reversed_rule_weak_channel'] expected_first=C1_joint_set_four_ways_any_order shadowed=[] -> BITES
+break 6: reds=['C7_only_minimal_conflict_is_the_triple'] expected_first=C7_only_minimal_conflict_is_the_triple shadowed=[] -> BITES
+break 7: reds=['C4_weak_channel_status_corridor_policy', 'C8_refinement_only_enlarges', 'C13_reversed_rule_weak_channel'] expected_first=C4_weak_channel_status_corridor_policy shadowed=['C8_refinement_only_enlarges'] -> BITES
+break 8: reds=['C9_no_basis_certifies_nothing'] expected_first=C9_no_basis_certifies_nothing shadowed=[] -> BITES
+break 9: reds=['C9_no_basis_certifies_nothing'] expected_first=C9_no_basis_certifies_nothing shadowed=[] -> BITES
+break 10: reds=['C10_reversed_rule_one_move_each_none_common', 'C13_reversed_rule_weak_channel'] expected_first=C10_reversed_rule_one_move_each_none_common shadowed=['C13_reversed_rule_weak_channel'] -> BITES
+break 11: reds=['C11_pairs_meet_triple_does_not'] expected_first=C11_pairs_meet_triple_does_not shadowed=[] -> BITES
+break 12: reds=['C1_joint_set_four_ways_any_order'] expected_first=C1_joint_set_four_ways_any_order shadowed=[] -> BITES
+break 13: reds=['H1_common_first_move_no_common_two_step_trajectory'] expected_first=H1_common_first_move_no_common_two_step_trajectory shadowed=[] -> BITES
+SUMMARY: 14/14 ok (battery green, every break bites first)
